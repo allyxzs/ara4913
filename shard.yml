@@ -1,0 +1,10 @@
+name: ara4913
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Interior Color Guide — Interactive interior color guide with educational guidance, myths and truths and FAQs (ARA 4913, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4913:
+    main: src/main.cr
